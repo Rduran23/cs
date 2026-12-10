@@ -1,0 +1,294 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Creative Soul web</title>
+<meta name="claude:search" content="Web de ejemplo para una marca de marketing y creación de contenido para redes sociales. Presenta servicios, la historia de la fundadora, un proyecto con un salón de belleza, mentorías y un formulario de contacto. Estética cálida en tonos nude, beige y marrón con flores secas ilustradas y logo en serif y letra manuscrita.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Great+Vibes&family=Jost:wght@400;500&display=swap" rel="stylesheet">
+<style>
+/* VOICE occasion, hushed and warm: a small studio that gives "alma" to pretty brands
+   IDEA a printed brand kit / moodboard card: linen paper, dried flowers, an arched frame, a phone showing a curated feed
+   PICTURE an arched window with pampas and eucalyptus, a phone with a harmonised 3x3 feed in brand tones
+   COLOUR ground sand #efe4d6, ink cocoa #3b2a22, support clay #b58a6c, accent rose #c98f86; night is deep cocoa
+   TYPE Cormorant Garamond caps for CREATIVE + Great Vibes for soul (from the logo), Jost for text
+   LAYOUT laptop: title column left over sand, arch picture right filling height; phone: title, picture, buttons */
+:root{color-scheme:light dark;--bg:light-dark(#efe4d6,#231915);--paper:light-dark(#f8f1e8,#2e221c);--ink:light-dark(#3b2a22,#f1e6da);--soft:light-dark(#6e5547,#cdb8a6);--clay:light-dark(#b58a6c,#c79b7b);--rose:light-dark(#c98f86,#d9a198);--deep:light-dark(#4a3329,#120c0a);--line:light-dark(#dccbb7,#4a382f)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:76px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Jost,system-ui,sans-serif;overflow-x:clip}
+img,svg{max-width:100%}
+a{color:inherit}
+.band{padding-block:clamp(44px,6vw,96px);padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+.wrap{max-width:1200px;margin:0 auto}
+h1,h2,h3{font-family:"Cormorant Garamond",Georgia,serif;font-weight:600;line-height:1.05;letter-spacing:-.01em;margin:0;text-wrap:balance}
+h2{font-size:clamp(34px,4.4vw,50px)}
+h3{font-size:26px}
+p{margin:0 0 1em;max-width:64ch}
+.script{font-family:"Great Vibes",cursive;font-weight:400;color:var(--clay)}
+nav{position:sticky;top:0;z-index:10;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:10px max(5vw,16px);flex-wrap:wrap}
+.logo{display:flex;align-items:baseline;gap:4px;text-decoration:none}
+.logo b{font:600 22px/1 "Cormorant Garamond",serif;letter-spacing:.08em}
+.logo i{font:400 28px/1 "Great Vibes",cursive;color:var(--clay);font-style:normal}
+nav ul{display:flex;gap:4px 18px;list-style:none;margin:0;padding:0;flex-wrap:wrap}
+nav ul a{text-decoration:none;font-size:15px;padding:10px 0;display:inline-block}
+nav ul a:hover{color:var(--clay)}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:0 26px;border-radius:999px;background:var(--deep);color:#f6ede3;text-decoration:none;font:500 16px Jost,sans-serif;border:0;cursor:pointer;transition:transform .2s,background .2s}
+.btn:hover{background:var(--clay);transform:translateY(-1px)}
+.btn.ghost{background:transparent;color:var(--ink);border:1px solid var(--ink)}
+.btn.ghost:hover{background:var(--ink);color:var(--bg)}
+:focus-visible{outline:2px solid var(--rose);outline-offset:3px}
+.hero{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:clamp(24px,5vw,72px);align-items:center}
+.hero h1{font-size:clamp(52px,8vw,104px);letter-spacing:.06em;font-weight:500}
+.hero h1 .script{display:block;font-size:1.15em;letter-spacing:0;margin:-.28em 0 0 .9em;line-height:1}
+.by{font:italic 500 20px "Cormorant Garamond",serif;color:var(--soft);margin:6px 0 22px}
+.lead{font-size:19px;color:var(--soft);max-width:32ch}
+.cta{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px}
+.pillars{display:flex;gap:10px 22px;flex-wrap:wrap;margin-top:30px;color:var(--soft);font-size:15px}
+.pillars span{white-space:nowrap}
+.art{position:relative;aspect-ratio:5/6;max-height:640px;width:100%}
+.art svg{position:absolute;inset:0;width:100%;height:100%}
+.sway{transform-origin:50% 100%;animation:sway 7s ease-in-out infinite alternate}
+@keyframes sway{from{transform:rotate(-1.6deg)}to{transform:rotate(1.6deg)}}
+@media(prefers-reduced-motion:reduce){.sway{animation:none}html{scroll-behavior:auto}}
+.about{background:var(--paper)}
+.about .wrap{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:clamp(24px,5vw,80px);align-items:start}
+.quote{font:italic 500 clamp(26px,3vw,34px)/1.25 "Cormorant Garamond",serif;border-left:1px solid var(--clay);padding-left:22px;margin-top:22px}
+.services .head{display:flex;justify-content:space-between;align-items:end;gap:24px;flex-wrap:wrap;margin-bottom:36px}
+.services .head p{color:var(--soft);margin:0}
+.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+.card{background:var(--paper);border:1px solid var(--line);border-radius:22px 22px 22px 4px;padding:28px 26px;display:flex;flex-direction:column;gap:10px}
+.card svg{width:44px;height:44px;color:var(--clay)}
+.card p{color:var(--soft);margin:0;font-size:15.5px}
+.card .tag{font-size:13px;color:var(--rose);font-weight:500}
+.process{background:var(--deep);color:#f3e8dc}
+.process h2{color:#f3e8dc}
+.steps{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:28px;margin-top:40px;counter-reset:s}
+.steps div{border-top:1px solid #8a6b59;padding-top:18px}
+.steps b{display:block;font:400 44px/1 "Great Vibes",cursive;color:#d6ad91;margin-bottom:8px}
+.steps h3{font-size:24px;color:#f3e8dc;margin-bottom:6px}
+.steps p{color:#d9c6b6;font-size:15.5px;margin:0}
+.work .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,5vw,72px);align-items:center}
+.feed{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;background:var(--paper);padding:14px;border-radius:24px;border:1px solid var(--line)}
+.feed div{aspect-ratio:4/5;border-radius:10px;display:flex;align-items:end;padding:8px;font-size:13px;color:#fff;position:relative;overflow:hidden}
+.feed div svg{position:absolute;inset:0;width:100%;height:100%}
+.feed div span{position:relative}
+.list{list-style:none;padding:0;margin:18px 0 0}
+.list li{padding:12px 0;border-bottom:1px solid var(--line);display:flex;gap:12px}
+.list li::before{content:"";flex:none;width:8px;height:8px;border-radius:50%;background:var(--rose);margin-top:9px}
+.note{font-size:13px;color:var(--soft)}
+.mentor{background:var(--paper)}
+.mentor .wrap{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:clamp(24px,5vw,72px);align-items:center}
+.box{background:var(--bg);border-radius:200px 200px 24px 24px;padding:70px 34px 34px;text-align:center;border:1px solid var(--line)}
+.box h3{font-size:30px;margin-bottom:12px}
+.box p{margin:0 auto 1em;color:var(--soft)}
+.contact .wrap{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:clamp(24px,5vw,72px)}
+form{display:grid;gap:16px;background:var(--paper);padding:clamp(22px,3vw,36px);border-radius:24px;border:1px solid var(--line)}
+.row2{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:16px}
+label{display:grid;gap:6px;font-size:14px;font-weight:500}
+input,select,textarea{font:16px Jost,sans-serif;color:var(--ink);background:var(--bg);border:1px solid var(--line);border-radius:12px;padding:12px 14px;min-height:48px;width:100%}
+textarea{min-height:120px;resize:vertical}
+input:focus,select:focus,textarea:focus{outline:2px solid var(--clay);outline-offset:1px}
+.ok{display:none;background:color-mix(in srgb,var(--rose) 22%,var(--paper));padding:14px 16px;border-radius:12px;font-size:15px}
+.ok.show{display:block}
+footer{background:var(--deep);color:#e9dccf}
+footer .wrap{display:flex;justify-content:space-between;gap:24px;flex-wrap:wrap;align-items:center}
+footer .logo b{color:#f3e8dc}
+footer p{margin:0;font-size:14px;color:#cdb8a6}
+@media(max-width:900px){.grid{grid-template-columns:repeat(2,minmax(0,1fr))}.steps{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:720px){nav ul{display:none}.hero,.about .wrap,.work .wrap,.mentor .wrap,.contact .wrap{grid-template-columns:minmax(0,1fr)}.art{max-height:460px;aspect-ratio:1/1}.lead{max-width:none}}
+@media(max-width:560px){.grid,.steps,.row2{grid-template-columns:minmax(0,1fr)}.hero h1 .script{margin-left:.5em}}
+</style>
+</head>
+<body>
+<nav><div class="wrap">
+  <a class="logo" href="#inicio" aria-label="Creative Soul, inicio"><b>CREATIVE</b><i>soul</i></a>
+  <ul><li><a href="#sobre-mi">Sobre mí</a></li><li><a href="#servicios">Servicios</a></li><li><a href="#proyectos">Proyectos</a></li><li><a href="#mentorias">Mentorías</a></li></ul>
+  <a class="btn" href="#contacto">Hablemos</a>
+</div></nav>
+
+<header id="inicio" class="band"><div class="wrap hero">
+  <div>
+    <h1>CREATIVE <span class="script">soul</span></h1>
+    <p class="by">by Vivian Sáez</p>
+    <p class="lead">Dando alma a marcas bonitas. Estrategia y contenido que conecta, desde Valencia y online.</p>
+    <div class="cta"><a class="btn" href="#contacto">Cuéntame tu idea</a><a class="btn ghost" href="#servicios">Ver servicios</a></div>
+    <div class="pillars"><span>Estrategia</span><span>Contenido</span><span>Comunicación</span></div>
+  </div>
+  <div class="art" aria-hidden="true">
+    <svg viewBox="0 0 500 600" preserveAspectRatio="xMidYMid meet">
+      <defs>
+        <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f6e7d6"/><stop offset="1" stop-color="#e3c6ac"/></linearGradient>
+        <linearGradient id="vase" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#c9a184"/><stop offset=".6" stop-color="#a87c5f"/><stop offset="1" stop-color="#8d634a"/></linearGradient>
+        <linearGradient id="ph" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#4a3329"/><stop offset="1" stop-color="#2b1d17"/></linearGradient>
+        <g id="leaf"><path d="M0 0c7-10 17-12 26-8C19 1 9 4 0 0z"/></g>
+        <g id="plume"><path d="M0 0c-6-30-4-70 8-110 10 40 8 80-8 110z"/></g>
+        <clipPath id="arch"><path d="M60 600V200a190 190 0 0 1 380 0v400z"/></clipPath>
+      </defs>
+      <path d="M60 600V200a190 190 0 0 1 380 0v400z" fill="url(#sky)"/>
+      <g clip-path="url(#arch)">
+        <circle cx="330" cy="170" r="70" fill="#f9efe3" opacity=".8"/>
+        <path d="M0 470q130-50 250-20t260-10V600H0z" fill="#d8b89c" opacity=".6"/>
+        <g id="stems"></g>
+      </g>
+      <path d="M60 600V200a190 190 0 0 1 380 0v400" fill="none" stroke="#b58a6c" stroke-width="2"/>
+      <ellipse cx="190" cy="584" rx="95" ry="10" fill="#3b2a22" opacity=".15"/>
+      <path d="M140 470q-20 50 8 110h84q28-60 8-110z" fill="url(#vase)"/>
+      <path d="M140 470h100" stroke="#8d634a" stroke-width="6" stroke-linecap="round"/>
+      <path d="M160 490q-10 40 4 80" stroke="#e7cbb2" stroke-width="4" fill="none" stroke-linecap="round" opacity=".7"/>
+      <g transform="translate(300 300) rotate(6)">
+        <ellipse cx="78" cy="288" rx="70" ry="9" fill="#3b2a22" opacity=".18"/>
+        <rect width="156" height="280" rx="24" fill="url(#ph)"/>
+        <rect x="8" y="10" width="140" height="260" rx="18" fill="#f8f1e8"/>
+        <rect x="58" y="16" width="40" height="6" rx="3" fill="#3b2a22"/>
+        <circle cx="34" cy="48" r="13" fill="#e3c6ac" stroke="#b58a6c" stroke-width="2"/>
+        <rect x="54" y="40" width="60" height="6" rx="3" fill="#3b2a22"/><rect x="54" y="52" width="44" height="5" rx="2.5" fill="#c9b09c"/>
+        <g id="tiles"></g>
+      </g>
+    </svg>
+  </div>
+</div></header>
+
+<section id="sobre-mi" class="band about"><div class="wrap">
+  <div>
+    <h2>Todo empieza con <span class="script">una idea</span></h2>
+    <p class="quote">"No se trata solo de crear contenido bonito. Se trata de crear contenido con personalidad, intención y mucho corazón."</p>
+  </div>
+  <div>
+    <p>Soy Vivian Sáez. Mi historia con la creación de contenido empezó casi sin darme cuenta, en mis propias redes sociales. Lo que comenzó como una forma de expresarme y dar rienda suelta a mi creatividad se fue convirtiendo en algo mucho más grande.</p>
+    <p>Con los años he desarrollado mis propios proyectos y he creado contenido para marcas, negocios y otros profesionales. Me he formado en Marketing y Publicidad y sigo explorando la inteligencia artificial y nuevas herramientas creativas.</p>
+    <p>Creative Soul no nace de cero. Nace de años de creatividad, aprendizaje y experiencias, y de las ganas de ayudar a cada marca a contar eso especial que tiene.</p>
+    <a class="btn ghost" href="https://www.instagram.com/viivsaez/" target="_blank" rel="noopener">Conóceme en Instagram</a>
+  </div>
+</div></section>
+
+<section id="servicios" class="band services"><div class="wrap">
+  <div class="head"><h2>¿En qué puedo <span class="script">ayudarte?</span></h2><p>Cada marca necesita algo distinto. Trabajo de forma cercana y adapto cada propuesta a tu proyecto.</p></div>
+  <div class="grid" id="svc"></div>
+</div></section>
+
+<section class="band process"><div class="wrap">
+  <h2>Así trabajamos juntas</h2>
+  <div class="steps" id="steps"></div>
+</div></section>
+
+<section id="proyectos" class="band work"><div class="wrap">
+  <div class="feed" id="feed" aria-label="Ejemplo de feed con estética armonizada"></div>
+  <div>
+    <h2>Proyecto: <span class="script">ByLeoCantero</span></h2>
+    <p style="margin-top:16px">Salón de belleza orgánica y Head Spa en Villanueva de Castellón. Desde el verano de 2026 creamos juntas contenido para su Instagram, con reels que muestran el día a día del salón, sus tratamientos y su equipo.</p>
+    <ul class="list">
+      <li>Ideas, guion y grabación de reels en el propio salón</li>
+      <li>Edición dinámica y adaptada a la esencia del negocio</li>
+      <li>Publicaciones en colaboración desde las dos cuentas</li>
+    </ul>
+    <p class="note" style="margin-top:16px">Las miniaturas son ilustrativas. En la web final irían las imágenes reales del proyecto.</p>
+  </div>
+</div></section>
+
+<section id="mentorias" class="band mentor"><div class="wrap">
+  <div>
+    <h2>Mentorías para <span class="script">crear con alma</span></h2>
+    <p style="margin-top:16px">Si prefieres llevar tú misma tus redes, te acompaño para que encuentres tu estilo, ordenes tus ideas y crees contenido con más confianza.</p>
+    <ul class="list">
+      <li>Revisión de tu perfil: feed, portadas, tipografías y colores</li>
+      <li>Ideas de contenido y reels pensadas para tu negocio</li>
+      <li>Organización y planificación para publicar con constancia</li>
+    </ul>
+  </div>
+  <div class="box">
+    <h3>Sesión de mentoría</h3>
+    <p>Online o en Valencia. Cuéntame en qué punto estás y te propongo el formato que mejor te encaje.</p>
+    <a class="btn" href="#contacto" data-topic="Mentoría">Quiero una mentoría</a>
+  </div>
+</div></section>
+
+<section id="contacto" class="band contact"><div class="wrap">
+  <div>
+    <h2>¿Hablamos?</h2>
+    <p style="margin-top:16px">¿Tienes una idea, un proyecto o simplemente te gustaría darle un cambio a tus redes? Escríbeme y lo vemos juntas.</p>
+    <p>También puedes escribirme por mensaje directo en Instagram: <a href="https://www.instagram.com/creativesoul.vs/" target="_blank" rel="noopener">@creativesoul.vs</a></p>
+    <p class="note">Valencia · Online</p>
+  </div>
+  <form id="f" novalidate>
+    <div class="row2">
+      <label for="n">Nombre<input id="n" name="n" autocomplete="name" required></label>
+      <label for="neg">Negocio o marca<input id="neg" name="neg"></label>
+    </div>
+    <div class="row2">
+      <label for="e">Email<input id="e" name="e" type="email" autocomplete="email" required></label>
+      <label for="t">Me interesa<select id="t" name="t"></select></label>
+    </div>
+    <label for="m">Cuéntame tu idea<textarea id="m" name="m" required></textarea></label>
+    <button class="btn" type="submit">Enviar mensaje</button>
+    <p class="ok" id="ok" role="status"></p>
+    <p class="note" style="margin:0">Web de ejemplo: el formulario aún no envía mensajes.</p>
+  </form>
+</div></section>
+
+<footer class="band" style="padding-block:36px"><div class="wrap">
+  <a class="logo" href="#inicio"><b>CREATIVE</b><i>soul</i></a>
+  <p>Marketing · RRSS · Reels · Branding · Mentorías</p>
+  <p><a href="https://www.instagram.com/creativesoul.vs/" target="_blank" rel="noopener">Instagram @creativesoul.vs</a></p>
+</div></footer>
+
+<script>
+{
+const ic={
+ pal:'<circle cx="22" cy="22" r="17" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="15" cy="17" r="3" fill="currentColor"/><circle cx="24" cy="13" r="3" fill="currentColor"/><circle cx="31" cy="20" r="3" fill="currentColor"/><path d="M20 39c-3-6 3-9 6-6" fill="none" stroke="currentColor" stroke-width="2"/>',
+ cam:'<rect x="5" y="12" width="26" height="22" rx="5" fill="none" stroke="currentColor" stroke-width="2"/><path d="M31 19l9-5v18l-9-5z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><circle cx="18" cy="23" r="5" fill="currentColor"/>',
+ phone:'<rect x="12" y="4" width="20" height="36" rx="5" fill="none" stroke="currentColor" stroke-width="2"/><rect x="16" y="11" width="5" height="5" rx="1" fill="currentColor"/><rect x="23" y="11" width="5" height="5" rx="1" fill="currentColor"/><rect x="16" y="18" width="5" height="5" rx="1" fill="currentColor"/><rect x="23" y="18" width="5" height="5" rx="1" fill="currentColor"/>',
+ grid:'<rect x="5" y="5" width="34" height="34" rx="8" fill="none" stroke="currentColor" stroke-width="2"/><path d="M5 17h34M5 27h34M17 5v34M27 5v34" stroke="currentColor" stroke-width="2"/>',
+ cal:'<rect x="5" y="9" width="34" height="30" rx="6" fill="none" stroke="currentColor" stroke-width="2"/><path d="M5 18h34M14 5v8M30 5v8" stroke="currentColor" stroke-width="2" stroke-linecap="round"/><circle cx="27" cy="28" r="3" fill="currentColor"/>',
+ star:'<path d="M22 5l4 12h12l-10 7 4 13-10-8-10 8 4-13-10-7h12z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/>'
+};
+const svc=[
+ ['pal','Creación de contenido','Diseño de publicaciones, ideas originales y contenido visual, de forma tradicional y con herramientas de inteligencia artificial.'],
+ ['cam','Grabación y edición de Reels','Desde la idea inicial hasta la edición final. Vídeos creativos, dinámicos y adaptados a la esencia de tu negocio.'],
+ ['phone','Gestión de redes sociales','Planificación, creación de contenido y gestión del perfil para mantener una presencia digital activa y cuidada.'],
+ ['grid','Diseño y estética de perfiles','La armonía del feed, las portadas, las tipografías y los colores: esos pequeños detalles que marcan la diferencia.'],
+ ['star','Contenido conmigo en cámara','¿Quieres vídeos para tu negocio pero prefieres no salir? Interpreto situaciones y doy vida a tus ideas.'],
+ ['cal','Gestión de agenda','Como opción extra, organizo y coordino tus citas para que gestiones mejor el día a día.','Extra']
+];
+document.getElementById('svc').innerHTML=svc.map(s=>`<article class="card"><svg viewBox="0 0 44 44">${ic[s[0]]}</svg>${s[3]?`<span class="tag">${s[3]}</span>`:''}<h3>${s[1]}</h3><p>${s[2]}</p></article>`).join('');
+
+const steps=[['Escucha','Hablamos de tu marca, lo que la hace especial y lo que necesitas.'],['Propuesta','Te preparo un plan a medida: contenido, estética y frecuencia.'],['Creación','Ideamos, grabamos, diseñamos y editamos con tu esencia.'],['Crecimiento','Publicamos, revisamos qué funciona y seguimos mejorando.']];
+document.getElementById('steps').innerHTML=steps.map((s,i)=>`<div><b>${['uno','dos','tres','cuatro'][i]}</b><h3>${s[0]}</h3><p>${s[1]}</p></div>`).join('');
+
+const tones=['#c9a184','#e3c6ac','#8d634a','#d8b2a4','#b58a6c','#efdcc8','#a87c5f','#c98f86','#d9bfa6'];
+const lbl=['Reel','Antes y después','Head Spa','Equipo','Reel','Color','Rutina','Detrás de cámaras','Novias'];
+document.getElementById('feed').innerHTML=tones.map((c,i)=>`<div style="background:${c}"><svg viewBox="0 0 40 50" preserveAspectRatio="xMidYMid slice"><circle cx="${12+i*3%20}" cy="${16+i*5%14}" r="${9+i%3*3}" fill="#fff" opacity=".18"/><path d="M0 ${38+i%3*3}q20-${6+i%4*2} 40 0V50H0z" fill="#3b2a22" opacity=".12"/></svg><span>${lbl[i]}</span></div>`).join('');
+
+const t=document.getElementById('tiles');let h='';
+tones.forEach((c,i)=>{const x=14+i%3*44,y=72+Math.floor(i/3)*60;h+=`<rect x="${x}" y="${y}" width="40" height="56" rx="5" fill="${c}"/>`;if(i%3===1)h+=`<path d="M${x+15} ${y+22}l12 6-12 6z" fill="#fff" opacity=".85"/>`});
+t.innerHTML=h;
+
+let s=7;const r=()=>(s=s*16807%2147483647)/2147483647;
+let g='';
+const stem=(x,ang,len,col,kind)=>{const ex=x+Math.sin(ang)*len,ey=470-Math.cos(ang)*len;
+ g+=`<path d="M${x} 470Q${x+Math.sin(ang)*len*.3} ${470-len*.6} ${ex} ${ey}" stroke="${col}" stroke-width="2.5" fill="none"/>`;
+ if(kind==='plume')g+=`<use href="#plume" transform="translate(${ex} ${ey+8}) rotate(${ang*57}) scale(${.9+r()*.5})" fill="${['#e9d3b8','#dcc0a0','#f2e2cf'][Math.floor(r()*3)]}"/>`;
+ else for(let k=1;k<7;k++){const f=k/7,px=x+(ex-x)*f,py=470+(ey-470)*f;g+=`<use href="#leaf" transform="translate(${px} ${py}) rotate(${(k%2?-50:-130)+ang*57}) scale(${.8+r()*.4})" fill="${k%2?'#9aa58a':'#b4b99c'}"/>`}
+};
+[[-0.55,250,'plume'],[-0.25,300,'leaf'],[-0.05,330,'plume'],[0.2,290,'plume'],[0.45,240,'leaf'],[-0.38,200,'leaf'],[0.1,220,'leaf'],[0.62,210,'plume']].forEach(a=>stem(190,a[0],a[1],'#a88b6c',a[2]));
+const st=document.getElementById('stems');st.innerHTML=`<g class="sway">${g}</g>`;
+
+const sel=document.getElementById('t');
+sel.innerHTML=['Creación de contenido','Reels','Gestión de redes','Estética de perfil','Mentoría','Otro'].map(o=>`<option>${o}</option>`).join('');
+document.querySelectorAll('[data-topic]').forEach(a=>a.addEventListener('click',()=>{sel.value=a.dataset.topic}));
+
+const f=document.getElementById('f'),ok=document.getElementById('ok');
+f.addEventListener('submit',e=>{e.preventDefault();
+ const bad=[...f.querySelectorAll('[required]')].find(x=>!x.value.trim()||(x.type==='email'&&!/^\S+@\S+\.\S+$/.test(x.value)));
+ if(bad){ok.textContent='Revisa el campo "'+bad.closest('label').firstChild.textContent.trim()+'", por favor.';ok.classList.add('show');bad.focus();return}
+ ok.textContent='¡Gracias, '+f.n.value.trim()+'! En la web real tu mensaje llegaría a Vivian. En esta versión de ejemplo no se ha enviado nada.';
+ ok.classList.add('show');f.reset();
+});
+}
+</script>
+</body>
+</html>
